@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Config_service/Config_service.iml" filepath="$PROJECT_DIR$/Config_service/Config_service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/backend_projet_beoge_bangre.iml" filepath="$PROJECT_DIR$/backend_projet_beoge_bangre.iml" />
+      <module fileurl="file://$PROJECT_DIR$/discover_service/discover_service.iml" filepath="$PROJECT_DIR$/discover_service/discover_service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/gatewaye_service/gatewaye_service.iml" filepath="$PROJECT_DIR$/gatewaye_service/gatewaye_service.iml" />
+    </modules>
+  </component>
+</project>
